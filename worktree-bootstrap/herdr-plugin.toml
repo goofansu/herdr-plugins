@@ -1,0 +1,10 @@
+id = "worktree-bootstrap"
+name = "Worktree bootstrap"
+version = "0.1.0"
+min_herdr_version = "0.8.0"
+description = "Run visible Worktrunk pre-start hooks after Herdr creates a worktree"
+platforms = ["macos", "linux"]
+
+[[events]]
+on = "worktree.created"
+command = ["bash", "on-worktree-created.sh"]
